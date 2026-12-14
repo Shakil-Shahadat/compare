@@ -149,6 +149,13 @@
 		compare();
 	}
 
+	// Restore values of the text boxes and compare them
+	document.body.onload = function () {
+		qs( '.text1' ).value = localStorage.getItem( 'text1' );
+		qs( '.text2' ).value = localStorage.getItem( 'text2' );
+		compare();
+	}
+
 	function compare()
 	{
 		// Store values of the text boxes
