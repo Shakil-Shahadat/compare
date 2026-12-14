@@ -140,6 +140,7 @@
 	function replaceThis( cls, data )
 	{
 		qs( cls ).value = qs( cls ).value.replaceAll( data, ' ' );
+		compare();
 	}
 
 	function removeThis( cls, data )
