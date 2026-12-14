@@ -61,14 +61,27 @@
 
 		<div class="mb-3">
 
-			<button class="btn btn-outline-primary btn-sm" onclick="pasteMe( '.text2' )">Paste</button>&nbsp;
+			<button class="btn btn-outline-primary btn-sm" title="Paste" onclick="pasteMe( '.text2' )">
+				<i class="bi bi-clipboard"></i>
+			</button>&nbsp;
 
-			<button class="btn btn-outline-secondary btn-sm" onclick="copyThis( '.text2' )">Copy</button>&nbsp;
+			<button class="btn btn-outline-secondary btn-sm" title="Copy" onclick="copyThis( '.text2' )">
+				<i class="bi bi-copy"></i>
+			</button>&nbsp;
 
-			<button class="btn btn-outline-success btn-sm" onclick="cutThis( '.text2' )">Cut</button>&nbsp;
+			<button class="btn btn-outline-success btn-sm" title="Cut" onclick="cutThis( '.text2' )">
+				<i class="bi bi-scissors"></i>
+			</button>&nbsp;
+
+			<button class="btn btn-outline-dark btn-sm" title="Clear" onclick="empty( '.text2' )">
+				<i class="bi bi-magic"></i>
+			</button>
+
+		</div>
+
 		<textarea class="text2 form-control mt-4 mb-4" rows="4" oninput="compare()"></textarea>
 
-			<button class="btn btn-outline-dark btn-sm" onclick="empty( '.text2' )">Clear</button>
+		<div>
 
 			Remove
 			<button class="btn btn-outline-primary btn-sm" title="Remove Dot" onclick="removeThis( '.text2', '.' )">.</button>&nbsp;
