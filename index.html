@@ -26,13 +26,22 @@
 				<i class="bi bi-clipboard"></i>
 			</button>&nbsp;
 
+			<button class="btn btn-outline-secondary btn-sm" title="Copy" onclick="copyThis( '.text1' )">
+				<i class="bi bi-copy"></i>
+			</button>&nbsp;
 
-			<button class="btn btn-outline-secondary btn-sm" onclick="copyThis( '.text1' )">Copy</button>&nbsp;
+			<button class="btn btn-outline-success btn-sm" title="Cut" onclick="cutThis( '.text1' )">
+				<i class="bi bi-scissors"></i>
+			</button>&nbsp;
 
-			<button class="btn btn-outline-success btn-sm" onclick="cutThis( '.text1' )">Cut</button>&nbsp;
+			<button class="btn btn-outline-dark btn-sm" title="Clear" onclick="empty( '.text1' )">
+				<i class="bi bi-magic"></i>
+			</button>
+
+		</div>
+
 		<textarea class="text1 form-control mb-4" rows="4" oninput="compare()" autofocus></textarea>
 
-			<button class="btn btn-outline-dark btn-sm" onclick="empty( '.text1' )">Clear</button>
 
 			Remove
 			<button class="btn btn-outline-primary btn-sm" title="Remove Dot" onclick="removeThis( '.text1', '.' )">.</button>&nbsp;
