@@ -162,11 +162,16 @@
 		compare();
 	}
 
-	function compare()
+	// Store values of the text boxes to the local storage
+	function storeValues()
 	{
-		// Store values of the text boxes
 		localStorage.setItem( 'text1', qs( '.text1' ).value );
 		localStorage.setItem( 'text2', qs( '.text2' ).value );
+	}
+
+	function compare()
+	{
+		storeValues();
 
 		// Don't compare if one of the textareas is empty
 		if ( qs( '.text1' ).value === '' || qs( '.text2' ).value === '' )
