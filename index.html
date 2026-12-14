@@ -145,6 +145,7 @@
 	function removeThis( cls, data )
 	{
 		qs( cls ).value = qs( cls ).value.replaceAll( data, '' );
+		compare();
 	}
 
 	function compare()
