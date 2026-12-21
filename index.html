@@ -73,42 +73,7 @@
 
 		<hr>
 
-		<div class="mb-3">
-
-			<button class="btn btn-outline-primary btn-sm" title="Paste" onclick="pasteMe( '.text2' )">
-				<i class="bi bi-clipboard"></i>
-			</button>&nbsp;
-
-			<button class="btn btn-outline-secondary btn-sm" title="Copy" onclick="copyThis( '.text2' )">
-				<i class="bi bi-copy"></i>
-			</button>&nbsp;
-
-			<button class="btn btn-outline-success btn-sm" title="Cut" onclick="cutThis( '.text2' )">
-				<i class="bi bi-scissors"></i>
-			</button>&nbsp;
-
-			<button class="btn btn-outline-dark btn-sm" title="Clear" onclick="empty( '.text2' )">
-				<i class="bi bi-magic"></i>
-			</button>
-
-		</div>
-
 		<textarea class="text2 form-control mt-4 mb-4" rows="8" oninput="compare()"></textarea>
-
-		<div>
-
-			Remove
-			<button class="btn btn-outline-primary btn-sm" title="Remove Dot" onclick="removeThis( '.text2', '.' )">.</button>&nbsp;
-			<button class="btn btn-outline-success btn-sm" title="Remove Underscore" onclick="removeThis( '.text2', '_' )">_</button>&nbsp;
-			<button class="btn btn-outline-dark btn-sm" title="Remove Hyphen" onclick="removeThis( '.text2', '-' )">-</button>&nbsp;
-			<button class="btn btn-outline-secondary btn-sm" title="Remove Space" onclick="removeThis( '.text2', ' ' )">&nbsp;</button>.<br><br>
-			Replace
-			<button class="btn btn-outline-primary btn-sm" title="Replace Dot" onclick="replaceThis( '.text2', '.' )">.</button>&nbsp;
-			<button class="btn btn-outline-success btn-sm" title="Replace Underscore" onclick="replaceThis( '.text2', '_' )">_</button>&nbsp;
-			<button class="btn btn-outline-dark btn-sm" title="Replace Hyphen" onclick="replaceThis( '.text2', '-' )">-</button>
-			with Space.
-
-		</div>
 
 		<div class="mt-4">
 
