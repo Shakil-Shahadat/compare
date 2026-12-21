@@ -20,6 +20,55 @@
 
 	<div class="col-8 offset-2 mt-4">
 
+		<div class="input-group mb-4">
+
+			<button class="btn btn-outline-primary btn-sm" title="Paste" onclick="pasteMe( '.text1' )">
+				<i class="bi bi-clipboard"></i>
+			</button>
+
+			<button class="btn btn-outline-secondary btn-sm" title="Copy" onclick="copyThis( '.text1' )">
+				<i class="bi bi-copy"></i>
+			</button>
+
+			<button class="btn btn-outline-success btn-sm" title="Cut" onclick="cutThis( '.text1' )">
+				<i class="bi bi-scissors"></i>
+			</button>
+
+			<button class="btn btn-outline-dark btn-sm" title="Clear" onclick="empty( '.text1' )">
+				<i class="bi bi-magic"></i>
+			</button>
+
+			<span class="input-group-text" style="width:56px;"></span>
+
+			<button class="btn btn-outline-primary btn-sm" title="Remove all dots" onclick="removeThis( '.text1', '.' )">
+				Remove .
+			</button>
+			<button class="btn btn-outline-success btn-sm" title="Remove all underscores" onclick="removeThis( '.text1', '_' )">
+				Remove _
+			</button>
+			<button class="btn btn-outline-dark btn-sm" title="Remove all hyphens" onclick="removeThis( '.text1', '-' )">
+				Remove -
+			</button>
+			<button class="btn btn-outline-secondary btn-sm" title="Remove all spaces" onclick="removeThis( '.text1', ' ' )">
+				Remove '&nbsp;'
+			</button>
+
+			<span class="input-group-text" style="width:56px;"></span>
+
+			<button class="btn btn-outline-primary btn-sm" title="Replace all dots" onclick="replaceThis( '.text1', '.' )">
+				Replace .
+			</button>
+			<button class="btn btn-outline-success btn-sm" title="Replace all underscores" onclick="replaceThis( '.text1', '_' )">
+				Replace _
+			</button>
+			<button class="btn btn-outline-dark btn-sm" title="Replace all hyphens" onclick="replaceThis( '.text1', '-' )">
+				Replace -
+			</button>
+
+			<span class="input-group-text">with Space</span>
+
+		</div><!-- .input-group -->
+
 		<textarea class="text1 form-control mb-4" rows="8" oninput="compare()" autofocus></textarea>
 
 		<hr>
